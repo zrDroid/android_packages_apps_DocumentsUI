@@ -15,10 +15,10 @@
  */
 package com.android.documentsui.picker
 
+import android.app.Activity
 import android.content.Intent
 import android.content.Intent.ACTION_GET_CONTENT
 import android.os.Bundle
-import androidx.appcompat.app.AppCompatActivity
 import com.android.documentsui.util.getPhotopickerGetContentComponentNameForType
 
 /**
@@ -26,7 +26,7 @@ import com.android.documentsui.util.getPhotopickerGetContentComponentNameForType
  * activity trampolines the intent to either Photopicker or to the PickActivity depending on whether
  * there are non-media mime types to handle.
  */
-class TrampolineActivity : AppCompatActivity() {
+class TrampolineActivity : Activity() {
     companion object {
         const val TAG = "TrampolineActivity"
     }
