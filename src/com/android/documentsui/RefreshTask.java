@@ -102,6 +102,10 @@ public class RefreshTask extends TimeoutTask<Void, Boolean> {
 
         final ContentResolver resolver = mDoc.userId.getContentResolver(mContext);
         final String authority = mDoc.authority;
+        if (authority == null || authority.isEmpty()) {
+            // A directory without a provider cannot support ContentResolver.refresh().
+            return false;
+        }
         boolean refreshSupported = false;
         ContentProviderClient client = null;
         try {
