@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Follow the same semantic system surfaces as Material3 on Android 14+. -->
+    <color name="app_background_color_m3">@android:color/system_surface_container_dark</color>
+    <color name="color_surface_header_m3">@android:color/system_surface_container_high_dark</color>
+</resources>
