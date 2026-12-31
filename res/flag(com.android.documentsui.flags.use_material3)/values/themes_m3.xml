@@ -35,6 +35,7 @@
     </style>
 
     <style name="DocumentsDefaultThemeM3" parent="@style/Theme.Material3Expressive.DayNight.NoActionBar">
+        <item name="documentsMainSurface">?attr/colorSurfaceBright</item>
 
         <!-- This only used by support lib, not allow to overlay -->
         <item name="windowActionBar">false</item>

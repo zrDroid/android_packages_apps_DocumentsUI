@@ -26,7 +26,7 @@
     android:paddingStart="@dimen/list_item_padding_start"
     android:paddingEnd="@dimen/list_item_padding_end"
     android:layout_marginEnd="@dimen/list_item_icon_margin_end"
-    android:background="?attr/colorSurfaceBright"
+    android:background="?attr/documentsMainSurface"
     android:visibility="gone">
 
     <!-- Column headers: Name only for compact/medium size screen -->

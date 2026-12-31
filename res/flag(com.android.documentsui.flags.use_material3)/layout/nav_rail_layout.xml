@@ -193,7 +193,7 @@
                         android:focusable="false"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:background="?attr/colorSurfaceBright"
+                        android:background="?attr/documentsMainSurface"
                         android:paddingHorizontal="@dimen/breadcrumb_padding_horizontal" />
                 </LinearLayout>
 

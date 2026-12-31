@@ -81,4 +81,7 @@
     <style name="TabTheme" parent="@android:style/Theme.DeviceDefault.DayNight">
         <item name="colorPrimary">@color/edge_effect</item>
     </style>
+    <style name="DocumentsAmoledThemeOverlay" parent="">
+        <item name="documentsMainSurface">?attr/colorSurfaceContainer</item>
+    </style>
 </resources>

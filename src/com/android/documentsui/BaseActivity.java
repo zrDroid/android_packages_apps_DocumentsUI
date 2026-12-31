@@ -309,6 +309,14 @@ public abstract class BaseActivity
 
         if (isUseMaterial3FlagEnabled() && SdkLevel.isAtLeastS()) {
             DynamicColors.applyToActivityIfAvailable(this);
+            // crDroid's AMOLED theme sets the native dark container surface to black.
+            // Keep Material's normal bright surface for every other theme.
+            if (SdkLevel.isAtLeastU()
+                    && (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
+                            == Configuration.UI_MODE_NIGHT_YES
+                    && getColor(android.R.color.system_surface_container_dark) == Color.BLACK) {
+                getTheme().applyStyle(R.style.DocumentsAmoledThemeOverlay, true);
+            }
         }
 
         super.onCreate(savedInstanceState);

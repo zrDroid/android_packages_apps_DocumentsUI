@@ -34,4 +34,6 @@
 
     <attr name="colorSearchBarBackground" format="color" />
 
+    <attr name="documentsMainSurface" format="color|reference" />
+
 </resources>
